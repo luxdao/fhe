@@ -13,7 +13,7 @@ import (
 	"sort"
 	"sync"
 
-	"github.com/luxfi/fhe"
+	"lux.network/fhe"
 )
 
 // ORSet is an Observed-Remove Set where tags are plaintext (for identity)

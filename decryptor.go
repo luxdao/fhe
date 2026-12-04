@@ -4,8 +4,8 @@
 package fhe
 
 import (
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/ring"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/ring"
 )
 
 // Decryptor decrypts FHE ciphertexts to boolean values

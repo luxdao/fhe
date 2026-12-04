@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/luxfi/lattice/v7/gpu"
+	"lux.network/lattice/v7/gpu"
 )
 
 // Batch NTT/INTT dispatch — routes to lattice/v7/gpu (Metal/CUDA) when a

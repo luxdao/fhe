@@ -7,7 +7,7 @@ import (
 	"crypto/sha256"
 	"encoding/binary"
 
-	lattice "github.com/luxfi/lattice/v7/types"
+	lattice "lux.network/lattice/v7/types"
 )
 
 // FHECiphertextHeader wraps every FHE buffer with the metadata required for

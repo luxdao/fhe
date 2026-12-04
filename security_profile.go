@@ -24,7 +24,7 @@
 
 package fhe
 
-import "github.com/luxfi/pq"
+import "lux.network/pq"
 
 // DefaultParamsForMode is the single seam every Liquid FHE chain
 // boot routes through to pick a ParametersLiteral. Picking

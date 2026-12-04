@@ -17,7 +17,7 @@ type FHEScheme uint32
 
 const (
 	// FHESchemeTFHE is the TFHE/FHEW boolean-circuit family with blind
-	// rotation bootstrap, as implemented by luxfi/fhe over luxfi/lattice.
+	// rotation bootstrap, as implemented by lux.network/fhe over lux.network/lattice.
 	FHESchemeTFHE FHEScheme = 0
 
 	// FHESchemeFHEW is the FHEW variant (kept distinct from TFHE for

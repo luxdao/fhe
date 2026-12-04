@@ -8,7 +8,7 @@ import (
 	"testing"
 	"unsafe"
 
-	lattice "github.com/luxfi/lattice/v7/types"
+	lattice "lux.network/lattice/v7/types"
 )
 
 // TestFHECiphertextHeader_CrossLangByteImage asserts byte-identical layout

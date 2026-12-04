@@ -6,7 +6,7 @@ package fhe
 import (
 	"fmt"
 
-	"github.com/luxfi/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/core/rlwe"
 )
 
 // Encryptor encrypts boolean values into FHE ciphertexts

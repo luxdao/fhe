@@ -15,7 +15,7 @@ Building an encrypted ERC-20 token end to end:
   framework (`github.com/luxfhe/torus`)
 - Reencrypt-for-user EIP-712 flow using `eip712-reencrypt.sol`
 - Submission through the Lux FHE Coprocessor
-  (`github.com/luxfi/fhe-coprocessor`)
+  (`lux.network/fhe-coprocessor`)
 
 The Solidity sources in this directory (`erc20.sol`,
 `eip712-reencrypt.sol`) are stable and continue to be the canonical

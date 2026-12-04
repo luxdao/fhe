@@ -47,6 +47,6 @@ npx hardhat task:merge-registers --contract <addr> --doc myDoc --field1 alice-ti
 
 ## Related
 
-- **Go implementation**: [github.com/luxfi/fhe/cmd/crdt](https://github.com/luxfi/fhe/tree/main/cmd/crdt) — Boolean-circuit LWW-Register with MUX selection
+- **Go implementation**: [lux.network/fhe/cmd/crdt](https://github.com/luxdao/fhe/tree/main/cmd/crdt) — Boolean-circuit LWW-Register with MUX selection
 - **LP-6501**: DocReceipts (on-chain document update receipts)
 - **LP-6502**: DAReceipts (data availability certificates)

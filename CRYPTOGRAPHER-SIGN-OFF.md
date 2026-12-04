@@ -1,7 +1,7 @@
-# Cryptographer sign-off -- luxfi/fhe Tier A artifact pack
+# Cryptographer sign-off -- lux.network/fhe Tier A artifact pack
 
 > Independent review of the Lux TFHE Tier A formal-artifact pack on
-> the `main` of `github.com/luxfi/fhe`.
+> the `main` of `lux.network/fhe`.
 > Reviewer: cryptographer agent (Hanzo Dev, internal review).
 
 ## Summary

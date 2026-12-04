@@ -1,4 +1,4 @@
-# Native CI for luxfi/fhe, on the git.hanzo.ai runner fleet.
+# Native CI for lux.network/fhe, on the git.hanzo.ai runner fleet.
 #
 # The whole tree rather than a named list, so a package added later is covered
 # without editing this file.

@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/lattice/v7/core/rgsw/blindrot"
-	"github.com/luxfi/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/core/rgsw/blindrot"
+	"lux.network/lattice/v7/core/rlwe"
 )
 
 // FheUintType represents the type of encrypted integer

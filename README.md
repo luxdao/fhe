@@ -2,17 +2,17 @@
 
 # Lux FHE
 
-[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/fhe&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/fhe&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/fhe&ref=main&action=deploy)
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/fhe&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/fhe&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/fhe&ref=main&action=deploy)
 
 Fully homomorphic encryption library for computing on encrypted data -- original Go implementation built on lattice-based cryptography.
 
 ```
-go get github.com/luxfi/fhe
+go get lux.network/fhe
 ```
 
 ## What This Is
 
-A from-scratch TFHE (Threshold Fully Homomorphic Encryption) implementation in Go. Built directly on `luxfi/lattice` (RLWE, RGSW, blind rotation) with NTT SIMD acceleration written in Go. Native FHE — no external library dependency; the Lux stack is self-contained.
+A from-scratch TFHE (Threshold Fully Homomorphic Encryption) implementation in Go. Built directly on `lux.network/lattice` (RLWE, RGSW, blind rotation) with NTT SIMD acceleration written in Go. Native FHE — no external library dependency; the Lux stack is self-contained.
 
 This library encrypts individual bits, bootstraps after every gate, and composes gates into arbitrary boolean circuits including full integer arithmetic. It supports encrypted integer types from 4-bit to 256-bit (including `euint160` for Ethereum addresses and `euint256` for uint256).
 
@@ -103,7 +103,7 @@ Rust bindings link against the C shared library via `build.rs`.
 ## Usage
 
 ```go
-import "github.com/luxfi/fhe"
+import "lux.network/fhe"
 
 // Setup
 params, _ := fhe.NewParametersFromLiteral(fhe.PN10QP27)
@@ -168,18 +168,18 @@ go test ./...
 
 ## Papers
 
-- [Lux TFHE](https://github.com/luxfi/papers/blob/main/lux-tfhe.pdf) -- TFHE construction and parameter analysis
-- [Lux FHE Smart Contracts](https://github.com/luxfi/papers/blob/main/lux-fhe-smart-contracts.pdf) -- encrypted EVM execution
-- [Lux FHE Benchmarks](https://github.com/luxfi/papers/blob/main/lux-fhe-benchmarks.pdf) -- gate timing on Apple M2 / EPYC / H100
-- [Lux FHE API](https://github.com/luxfi/papers/blob/main/lux-fhe-api.pdf) -- precompile interface specification
-- [Lux FHE MPC Hybrid](https://github.com/luxfi/papers/blob/main/lux-fhe-mpc-hybrid.pdf) -- threshold decryption via MPC
-- [Lux NTT Transform](https://github.com/luxfi/papers/blob/main/lux-ntt-transform.pdf) -- SIMD NTT optimization
+- [Lux TFHE](https://github.com/luxdao/papers/blob/main/lux-tfhe.pdf) -- TFHE construction and parameter analysis
+- [Lux FHE Smart Contracts](https://github.com/luxdao/papers/blob/main/lux-fhe-smart-contracts.pdf) -- encrypted EVM execution
+- [Lux FHE Benchmarks](https://github.com/luxdao/papers/blob/main/lux-fhe-benchmarks.pdf) -- gate timing on Apple M2 / EPYC / H100
+- [Lux FHE API](https://github.com/luxdao/papers/blob/main/lux-fhe-api.pdf) -- precompile interface specification
+- [Lux FHE MPC Hybrid](https://github.com/luxdao/papers/blob/main/lux-fhe-mpc-hybrid.pdf) -- threshold decryption via MPC
+- [Lux NTT Transform](https://github.com/luxdao/papers/blob/main/lux-ntt-transform.pdf) -- SIMD NTT optimization
 
 ## Dependencies
 
-- [`luxfi/lattice`](https://github.com/luxfi/lattice) -- RLWE, RGSW, ring operations, blind rotation (the actual lattice math)
+- [`lux.network/lattice`](https://github.com/luxdao/lattice) -- RLWE, RGSW, ring operations, blind rotation (the actual lattice math)
 
-Self-contained — `luxfi/lattice` is the only external dependency, and it lives in the same ecosystem.
+Self-contained — `lux.network/lattice` is the only external dependency, and it lives in the same ecosystem.
 
 ## License
 

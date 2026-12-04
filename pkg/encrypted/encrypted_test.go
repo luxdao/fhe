@@ -8,7 +8,7 @@ import (
 	"encoding/gob"
 	"testing"
 
-	"github.com/luxfi/fhe"
+	"lux.network/fhe"
 )
 
 // testEnv holds shared FHE key material. Keygen is expensive (~2s), so

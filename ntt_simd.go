@@ -4,7 +4,7 @@
 // Package fhe NTT thin wrapper.
 //
 // This file is a delegating wrapper around the unified Lux NTT
-// substrate at github.com/luxfi/math/ntt/subring (the Lattigo-derived
+// substrate at lux.network/math/ntt/subring (the Lattigo-derived
 // Montgomery negacyclic NTT body, mirrored on the C++ side by
 // crypto/fhe/cpp/backends/cpu/ntt_cpu.cpp via
 // lux::crypto::corona::lattice_ring::NTTStandard).
@@ -20,7 +20,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/luxfi/math/ntt/subring"
+	"lux.network/math/ntt/subring"
 )
 
 // NTTEngine is a thin wrapper around a cached *subring.SubRing

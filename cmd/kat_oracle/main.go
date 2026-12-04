@@ -39,7 +39,7 @@ import (
 	"os"
 	"sort"
 
-	"github.com/luxfi/fhe"
+	"lux.network/fhe"
 )
 
 type katEntry struct {

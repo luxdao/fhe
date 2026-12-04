@@ -6,8 +6,8 @@ package fhe
 import (
 	"fmt"
 
-	"github.com/luxfi/lattice/v7/core/rgsw/blindrot"
-	"github.com/luxfi/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/core/rgsw/blindrot"
+	"lux.network/lattice/v7/core/rlwe"
 )
 
 // ========== Comparison Operations ==========

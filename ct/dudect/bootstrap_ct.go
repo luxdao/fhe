@@ -35,7 +35,7 @@ import (
 	"crypto/rand"
 	"unsafe"
 
-	"github.com/luxfi/fhe"
+	"lux.network/fhe"
 )
 
 const kBootstrapValidPool = 16

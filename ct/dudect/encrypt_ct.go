@@ -38,7 +38,7 @@ import "C"
 import (
 	"unsafe"
 
-	"github.com/luxfi/fhe"
+	"lux.network/fhe"
 )
 
 // Long-lived fixture.

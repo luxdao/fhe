@@ -5,9 +5,9 @@ import (
 	"crypto/sha256"
 	"fmt"
 
-	"github.com/luxfi/database/encdb"
-	"github.com/luxfi/database/zapdb"
-	"github.com/luxfi/metric"
+	"lux.network/database/encdb"
+	"lux.network/database/zapdb"
+	"lux.network/metric"
 )
 
 // Store wraps encrypted ZapDB for FHE key material and ciphertext storage.

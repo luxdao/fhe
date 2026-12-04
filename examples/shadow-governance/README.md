@@ -54,7 +54,7 @@ npx hardhat task:list-ministries --contract <addr>
 
 ## Related
 
-- **Go implementation**: [github.com/luxfi/fhe/cmd/vote](https://github.com/luxfi/fhe/tree/main/cmd/vote) — Boolean-circuit encrypted voting
+- **Go implementation**: [lux.network/fhe/cmd/vote](https://github.com/luxdao/fhe/tree/main/cmd/vote) — Boolean-circuit encrypted voting
 - **Pars voting app**: [pars.vote](https://pars.vote) — Production deployment
 - **PIP-0012**: Encrypted Voting protocol
 - **LP-6500**: fheCRDT Architecture

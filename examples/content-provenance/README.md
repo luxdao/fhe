@@ -46,7 +46,7 @@ npx hardhat task:verify-provenance --contract <addr> --id 0
 
 ## Related
 
-- **Go implementation**: [github.com/luxfi/fhe/cmd/provenance](https://github.com/luxfi/fhe/tree/main/cmd/provenance) — Boolean-circuit model provenance
-- **Go media seal**: [github.com/luxfi/fhe/cmd/mediaseal](https://github.com/luxfi/fhe/tree/main/cmd/mediaseal) — Media authentication
+- **Go implementation**: [lux.network/fhe/cmd/provenance](https://github.com/luxdao/fhe/tree/main/cmd/provenance) — Boolean-circuit model provenance
+- **Go media seal**: [lux.network/fhe/cmd/mediaseal](https://github.com/luxdao/fhe/tree/main/cmd/mediaseal) — Media authentication
 - **LP-0535**: Data Integrity Seal Protocol
 - **LP-0530**: Z-Chain Receipt Registry

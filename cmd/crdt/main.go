@@ -21,7 +21,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/luxfi/fhe"
+	"lux.network/fhe"
 )
 
 // encryptedRegister holds an encrypted LWW-Register entry.

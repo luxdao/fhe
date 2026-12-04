@@ -19,7 +19,7 @@ import (
 	"sync/atomic"
 	"unsafe"
 
-	"github.com/luxfi/fhe"
+	"lux.network/fhe"
 )
 
 // ═══════════════════════════════════════════════════════════════════════

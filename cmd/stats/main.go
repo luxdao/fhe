@@ -25,7 +25,7 @@ import (
 
 	"math/rand/v2"
 
-	"github.com/luxfi/fhe"
+	"lux.network/fhe"
 )
 
 func main() {

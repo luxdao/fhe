@@ -13,10 +13,10 @@ LuxFHE (`github.com/luxfhe`) provides a complete FHE stack for Lux blockchain - 
 | `@luxfhe/wasm` | Bindings | TFHE WASM bindings (web + node via conditional exports) |
 | `@luxfhe/kms` | Bindings | KMS bindings (web + node via conditional exports) |
 
-**Canonical Contracts:** FHE contracts are published as part of `@luxfi/contracts` at `~/work/lux/standard`.
+**Canonical Contracts:** FHE contracts are published as part of `@luxdao/contracts` at `~/work/lux/standard`.
 
 ```
-@luxfi/contracts/contracts/fhe/     # Canonical FHE contracts location
+@luxdao/contracts/contracts/fhe/     # Canonical FHE contracts location
 ├── FHE.sol                         # Core FHE library
 ├── IFHE.sol                        # FHE interface and types
 ├── FheOS.sol                       # FHE OS precompiles
@@ -184,7 +184,7 @@ luxfhe/
 │  └───────────────────────────────┘  └───────────────────────────────┘  │
 ├─────────────────────────────────────────────────────────────────────────┤
 │                    Cryptographic Foundations                             │
-│     github.com/luxfi/tfhe (Pure Go)  ·  github.com/luxfi/lattice       │
+│     lux.network/tfhe (Pure Go)  ·  lux.network/lattice       │
 └─────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -273,7 +273,7 @@ The `fhed` daemon provides a standalone FHE server for fully homomorphic encrypt
 ### Quick Start
 ```bash
 # Install
-go install github.com/luxfi/fhe/cmd/fhed@latest
+go install lux.network/fhe/cmd/fhed@latest
 
 # Start daemon (auto-generates keys on first run)
 fhed start --http :8448
@@ -303,7 +303,7 @@ fhed reshare --input ./keys --new-t 3 --new-n 5 --output ./reshared
 - **Boolean gates** - AND, OR, XOR, NOT, NAND, NOR, XNOR, MUX, MAJORITY
 - **Bit-by-bit encryption** - true TFHE with bootstrapping
 - **Integer support** - uint32/uint64 as arrays of encrypted bits
-- **mDNS discovery** - zero-config cluster formation via `github.com/luxfi/mdns`
+- **mDNS discovery** - zero-config cluster formation via `lux.network/mdns`
 - **LSSS resharing** - add/remove nodes without full key regeneration
 - **Proactive security** - share refresh to invalidate compromised shares
 
@@ -348,10 +348,10 @@ curl http://localhost:8448/v1/fhe/cluster/status
 
 ## mDNS Discovery Package
 
-Zero-config peer discovery for local networks: `github.com/luxfi/mdns`
+Zero-config peer discovery for local networks: `lux.network/mdns`
 
 ```go
-import "github.com/luxfi/mdns"
+import "lux.network/mdns"
 
 // Create discovery
 disc := mdns.New("_fhed._tcp", "node-1", 8448,
@@ -544,7 +544,7 @@ function reveal(bytes32 requestId) external view returns (bytes memory result, b
 - confidential-contracts, confidential-voting
 - rng-game, rps-game, secret-santa, voting
 
-**⚠️ Not using @luxfi/contracts:**
+**⚠️ Not using @luxdao/contracts:**
 - `dapps/` - Uses `@fhevm/solidity` (lux's library)
 - `poker/`, `kuhn-poker/` - Custom implementation
 - `ticketing/`, `tickets/` - Package manager issues
@@ -553,7 +553,7 @@ function reveal(bytes32 requestId) external view returns (bytes memory result, b
 
 | Package | Version | Purpose |
 |---------|---------|---------|
-| `@luxfi/contracts` | 1.4.0 | Solidity FHE library |
+| `@luxdao/contracts` | 1.4.0 | Solidity FHE library |
 | `@luxfhe/sdk` | 0.5.0 | JavaScript SDK |
 
 ## Licenses
@@ -582,7 +582,7 @@ All code uses permissive licenses:
 | Method | Path |
 |--------|------|
 | `NTTInPlace(coeffs)` / `INTTInPlace(coeffs)` | Single polynomial, CPU subring. |
-| `NTTBatch(polys) / INTTBatch(polys)` | Batch dispatch — `luxfi/lattice/v7/gpu` (Metal/CUDA) when `gpu.GPUAvailable()` AND the engine's `(N,Q)` passes byte-equality probe; otherwise per-poly CPU. |
+| `NTTBatch(polys) / INTTBatch(polys)` | Batch dispatch — `lux.network/lattice/v7/gpu` (Metal/CUDA) when `gpu.GPUAvailable()` AND the engine's `(N,Q)` passes byte-equality probe; otherwise per-poly CPU. |
 | `GPUNTTAvailable()` | Reports whether the GPU path serves this engine. |
 
 CGo is the only build-tag axis. The byte-equality probe runs once per `(N, Q)`

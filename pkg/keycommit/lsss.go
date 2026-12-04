@@ -7,7 +7,7 @@
 //
 // Its shares cannot decrypt: the key is generated whole by whoever calls
 // CommitKey, and what gets shared is a hash of it. Threshold custody of an FHE
-// key is github.com/luxfi/threshold/protocols/tfhe.
+// key is lux.network/threshold/protocols/tfhe.
 
 package keycommit
 

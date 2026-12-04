@@ -2,7 +2,7 @@
 // See the file LICENSE for licensing terms.
 
 // Package cli provides the "fhe" subcommand for the lux CLI.
-// It wires directly to the github.com/luxfi/fhe package for
+// It wires directly to the lux.network/fhe package for
 // key generation, encryption, decryption, and evaluation.
 package cli
 
@@ -11,7 +11,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/luxfi/fhe"
+	"lux.network/fhe"
 	"github.com/spf13/cobra"
 )
 

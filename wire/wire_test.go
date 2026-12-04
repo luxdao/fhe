@@ -8,7 +8,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/luxfi/math/codec"
+	"lux.network/math/codec"
 )
 
 func encodeUvarint(out *bytes.Buffer, v uint64) {

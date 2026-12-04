@@ -20,7 +20,7 @@ The closure strategy mirrors the Pulsar EC pack: each top-level
 theorem is reduced to a small set of **named functional hypotheses**
 (LWE encrypt/decrypt inverse; blind-rotation LUT spec; sample
 extraction spec; modulus-switch spec) which are imports from the
-`luxfi/lattice/v7` Go reference implementation. The companion
+`lux.network/lattice/v7` Go reference implementation. The companion
 artifact track for the lattice/v7 hot path is the dual-runtime
 byte-equivalence theorem in
 `~/work/lux/proofs/fhe/dual-runtime-equivalence.tex`.

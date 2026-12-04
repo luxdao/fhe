@@ -10,7 +10,7 @@ import (
 	"sort"
 	"sync"
 
-	"github.com/luxfi/fhe"
+	"lux.network/fhe"
 	"golang.org/x/crypto/sha3"
 )
 

@@ -4,7 +4,7 @@
 // FHE enables computation on encrypted bits with bootstrapping after each gate,
 // making it ideal for arbitrary boolean circuits including EVM execution.
 //
-// This implementation is built on luxfi/lattice primitives:
+// This implementation is built on lux.network/lattice primitives:
 //   - LWE encryption for bits
 //   - RGSW for bootstrap keys
 //   - Blind rotations for programmable bootstrapping
@@ -18,11 +18,11 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/luxfi/lattice/v7/core/rgsw/blindrot"
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/utils"
-	"github.com/luxfi/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/core/rgsw/blindrot"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/utils"
+	"lux.network/lattice/v7/utils/sampling"
 	"golang.org/x/crypto/hkdf"
 )
 

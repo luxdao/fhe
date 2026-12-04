@@ -37,7 +37,7 @@ import (
 	"crypto/rand"
 	"unsafe"
 
-	"github.com/luxfi/fhe"
+	"lux.network/fhe"
 )
 
 // Pool size -- K independent valid ciphertexts. dudect class A uses

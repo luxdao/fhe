@@ -23,7 +23,7 @@
         "name": "luxlattice",
         "notes": "BatchNTT path SIGSEGVs at every (N,B) tested per #121; single-poly works but is 12x slower than Go.",
         "purpose": "Generic Montgomery-form NTT for ring.SubRing dispatch (the #121 measurement target).",
-        "reachable": "yes (via libluxlattice + luxfi/lattice/v7/gpu cgo)",
+        "reachable": "yes (via libluxlattice + lux.network/lattice/v7/gpu cgo)",
         "source_path": "/Users/z/work/lux/cpp/lattice/src/metal/metal_ntt.mm"
       },
       "status": "ok",
@@ -88,7 +88,7 @@
         "name": "luxlattice",
         "notes": "BatchNTT path SIGSEGVs at every (N,B) tested per #121; single-poly works but is 12x slower than Go.",
         "purpose": "Generic Montgomery-form NTT for ring.SubRing dispatch (the #121 measurement target).",
-        "reachable": "yes (via libluxlattice + luxfi/lattice/v7/gpu cgo)",
+        "reachable": "yes (via libluxlattice + lux.network/lattice/v7/gpu cgo)",
         "source_path": "/Users/z/work/lux/cpp/lattice/src/metal/metal_ntt.mm"
       },
       "status": "ok",

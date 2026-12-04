@@ -6,7 +6,7 @@ package fhe
 import (
 	"testing"
 
-	"github.com/luxfi/pq"
+	"lux.network/pq"
 )
 
 // TestDefaultParamsForMode_StrictPQReturnsPQLiteral pins the

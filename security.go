@@ -1,7 +1,7 @@
 // Package fhe - Security Levels
 //
 // This file defines standard security parameter sets that are compatible
-// across both Go (luxfi/fhe) and C++ (OpenFHE) implementations.
+// across both Go (lux.network/fhe) and C++ (OpenFHE) implementations.
 //
 // # Security Levels
 //

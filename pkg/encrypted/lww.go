@@ -18,7 +18,7 @@ import (
 	"encoding/gob"
 	"fmt"
 
-	"github.com/luxfi/fhe"
+	"lux.network/fhe"
 )
 
 // Register holds an encrypted LWW-Register: a (value, timestamp) pair

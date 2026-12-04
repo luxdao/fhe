@@ -40,6 +40,6 @@ npx hardhat task:batch-seal --contract <address> --count 10
 
 ## Related
 
-- **Go implementation**: [github.com/luxfi/fhe/cmd/seal](https://github.com/luxfi/fhe/tree/main/cmd/seal) — Boolean-circuit FHE seal using XNOR+AND chain
+- **Go implementation**: [lux.network/fhe/cmd/seal](https://github.com/luxdao/fhe/tree/main/cmd/seal) — Boolean-circuit FHE seal using XNOR+AND chain
 - **LP-0530**: Z-Chain Receipt Registry (Poseidon2 Merkle accumulator)
 - **LP-3658**: Poseidon2 Precompile (ZK-friendly hashing)

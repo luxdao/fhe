@@ -10,7 +10,7 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/fhe"
+	"lux.network/fhe"
 )
 
 // KeyCommitment represents a party's share of the FHE secret key
@@ -45,7 +45,7 @@ type CommitResult struct {
 // and cannot perform threshold decryption.
 //
 // Deprecated: for threshold custody use
-// github.com/luxfi/threshold/protocols/tfhe.
+// lux.network/threshold/protocols/tfhe.
 func CommitKey(params fhe.Parameters, threshold, total int, sessionID string) (*CommitResult, error) {
 	if threshold > total {
 		return nil, fmt.Errorf("threshold %d exceeds total %d", threshold, total)

@@ -8,7 +8,7 @@ import (
 	"testing"
 	"unsafe"
 
-	lattice "github.com/luxfi/lattice/v7/types"
+	lattice "lux.network/lattice/v7/types"
 )
 
 func TestFHEScheme_StableValues(t *testing.T) {

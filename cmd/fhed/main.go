@@ -21,11 +21,11 @@ import (
 	"github.com/google/uuid"
 	"github.com/urfave/cli/v3"
 
-	"github.com/luxfi/fhe"
-	"github.com/luxfi/fhe/pkg/membership"
-	"github.com/luxfi/fhe/pkg/store"
-	"github.com/luxfi/fhe/pkg/keycommit"
-	"github.com/luxfi/mdns"
+	"lux.network/fhe"
+	"lux.network/fhe/pkg/membership"
+	"lux.network/fhe/pkg/store"
+	"lux.network/fhe/pkg/keycommit"
+	"lux.network/mdns"
 )
 
 const Version = "0.3.0"

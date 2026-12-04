@@ -8,7 +8,7 @@ import (
 	"sort"
 	"sync"
 
-	"github.com/luxfi/fhe"
+	"lux.network/fhe"
 )
 
 // ErrUnauthorizedNode is returned when a nodeID is not in the authorized set.

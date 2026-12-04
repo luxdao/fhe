@@ -3,19 +3,19 @@
 
 // Package wire is fhe's wire-format hardening boundary.
 //
-// LP-107 Phase 5: fhe consumes luxfi/math/codec for bounded
+// LP-107 Phase 5: fhe consumes lux.network/math/codec for bounded
 // decoding of FHE ciphertext / key / param-pack frames. FHE wire
 // formats nest more deeply than pulsar's lattice frames (a CKKS
 // ciphertext is a Vec<Poly> over an RNS chain of Vec<u64>; an
 // EvaluationKey is a tuple of those), so the bounded depth + size
-// caps in luxfi/math/codec are essential.
+// caps in lux.network/math/codec are essential.
 package wire
 
 import (
 	"bytes"
 	"fmt"
 
-	"github.com/luxfi/math/codec"
+	"lux.network/math/codec"
 )
 
 // MaxFHESliceLen — FHE caps. PN11QP54 ring is 2048 coeffs/poly with

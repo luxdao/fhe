@@ -24,7 +24,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/luxfi/fhe"
+	"lux.network/fhe"
 )
 
 func main() {
